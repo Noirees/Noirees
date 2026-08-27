@@ -1,9 +1,9 @@
-## Hi there 👋
+## Trust no one.
 
 <table>
 <tr>
 <td valign="top" width="60%">
-## Trust no one.
+
 <br>“I’m still a beginner in coding.”<br><br>“Staying quiet won't solve the problem, but it won't cause one either.”
 
 
